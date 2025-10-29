@@ -1,0 +1,33 @@
+/* MallDirectory.css */
+
+/* Styles for mall name */
+.mallName {
+    font-size: 6rem;
+    margin-bottom: 20px;
+  }
+  
+  /* Styles for stalls list */
+  .stallsList {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  /* Styles for individual stall item */
+  .stallItem {
+    margin-bottom: 10px;
+  }
+  
+  /* Styles for stall button */
+  .stallButton {
+    padding: 10px 26px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+  }
+  
+  .stallButton:hover {
+    background-color: #0056b3; /* Darker shade on hover */
+  }
+  
